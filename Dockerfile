@@ -1,0 +1,1 @@
+mongodb+srv://dhananjay-vehicle:<db_password>@cluster0.datck8s.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0

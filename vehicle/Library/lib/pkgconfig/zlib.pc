@@ -1,0 +1,13 @@
+prefix=H:/GenAI Projects/insurance-mlops/vehicle/Library
+exec_prefix=H:/GenAI Projects/insurance-mlops/vehicle/Library
+libdir=H:/GenAI Projects/insurance-mlops/vehicle/Library/lib
+sharedlibdir=H:/GenAI Projects/insurance-mlops/vehicle/Library/lib
+includedir=H:/GenAI Projects/insurance-mlops/vehicle/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
